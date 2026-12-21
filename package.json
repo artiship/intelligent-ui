@@ -1,0 +1,21 @@
+{
+  "name": "intelligent-ui",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source Intelligent UI: Markdown + JSX + JavaScript responses for any host app",
+  "license": "LicenseRef-MITNC-1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @intelligent-ui/core && npm run build -w @intelligent-ui/runtime && npm run build -w @intelligent-ui/renderer-web && npm run build -w @intelligent-ui/vanilla && npm run build -w @intelligent-ui/react && npm run build -w @intelligent-ui/vue && npm run build -w intelligent-ui-demo",
+    "test": "npm run test -w @intelligent-ui/core && npm run test -w @intelligent-ui/runtime && npm run test -w @intelligent-ui/renderer-web && npm run test -w @intelligent-ui/vanilla && npm run test -w intelligent-ui-demo",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev": "npm run dev -w intelligent-ui-demo"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
